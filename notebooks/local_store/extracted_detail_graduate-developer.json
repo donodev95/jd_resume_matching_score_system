@@ -1,0 +1,390 @@
+{
+  "job_titles": [],
+  "specializations": [
+    {
+      "keywords": [
+        "devops"
+      ],
+      "text": "Contribute to CI/CD pipeline tasks under supervision, such as environment setup, build verifications, and status checks using Azure DevOps .",
+      "block_index": 17
+    },
+    {
+      "keywords": [
+        "devops",
+        "collaboration"
+      ],
+      "text": "Participate in code reviews, sprint planning, and daily stand-ups , developing strong habits of collaboration and continuous learning.",
+      "block_index": 19
+    },
+    {
+      "keywords": [
+        "computer science",
+        "software engineering"
+      ],
+      "text": "Degree in Computer Science, Software Engineering, or equivalent practical experience.",
+      "block_index": 22
+    },
+    {
+      "keywords": [
+        "devops",
+        "infrastructure reliability",
+        "test automation"
+      ],
+      "text": "Interest in DevOps , infrastructure reliability , or test automation.",
+      "block_index": 30
+    },
+    {
+      "keywords": [
+        "transport",
+        "infrastructure"
+      ],
+      "text": "We're solving real infrastructure problems—building software used by engineers, consultancies, and government agencies to plan smarter transport networks. As part of the team:",
+      "block_index": 33
+    },
+    {
+      "keywords": [
+        "software engineering"
+      ],
+      "text": "You'll gain deep exposure to modern software engineering practices and tools.",
+      "block_index": 35
+    },
+    {
+      "keywords": [
+        "engineering"
+      ],
+      "text": "You'll learn from talented team committed to mentorship, quality , and impact.",
+      "block_index": 37
+    },
+    {
+      "keywords": [
+        "engineering",
+        "software",
+        "ai"
+      ],
+      "text": "You will help create world-first product that tackles real-world problems at the intersection of engineering, software, and AI—making true impact on the industry .",
+      "block_index": 38
+    }
+  ],
+  "experience_levels": [
+    {
+      "keywords": [
+        "equivalent practical experience"
+      ],
+      "text": "Degree in Computer Science, Software Engineering, or equivalent practical experience.",
+      "block_index": 22
+    },
+    {
+      "keywords": [
+        "junior"
+      ],
+      "text": "Comfortable asking questions and working with senior developers to grow fast.",
+      "block_index": 26
+    }
+  ],
+  "role_responsibilities": [
+    {
+      "keywords": [
+        "support",
+        "ship",
+        "quality",
+        "software"
+      ],
+      "text": "You will play supporting role across the software development and release lifecycle—helping the team ship quality software that' ready for real-world testing by engineers and transport planners.",
+      "block_index": 3
+    },
+    {
+      "keywords": [
+        "write",
+        "maintain",
+        "unit",
+        "integration",
+        "tests"
+      ],
+      "text": "Help write and maintain unit and integration tests , especially around features used by pilot and beta testers.",
+      "block_index": 7
+    },
+    {
+      "keywords": [
+        "test",
+        "verify"
+      ],
+      "text": "Assist with internal release testing and acceptance verification before each external deployment.",
+      "block_index": 9
+    },
+    {
+      "keywords": [
+        "reproduce",
+        "triage"
+      ],
+      "text": "Work with team leads to reproduce and triage issues reported by pilot clients and QA teams.",
+      "block_index": 10
+    },
+    {
+      "keywords": [
+        "create",
+        "update",
+        "test cases",
+        "mock datasets",
+        "internal documentation"
+      ],
+      "text": "Create or update test cases , mock datasets, and internal documentation to support smooth deployment workflows.",
+      "block_index": 11
+    },
+    {
+      "keywords": [
+        "investigate",
+        "resolve"
+      ],
+      "text": "Investigate and help resolve bugs discovered in production or staging environments.",
+      "block_index": 13
+    },
+    {
+      "keywords": [
+        "log issues",
+        "suggest probable root causes",
+        "propose initial fixes"
+      ],
+      "text": "Log issues clearly , suggest probable root causes, and propose initial fixes where appropriate.",
+      "block_index": 14
+    },
+    {
+      "keywords": [
+        "patch",
+        "verify"
+      ],
+      "text": "Collaborate with DevOps and senior developers to patch and verify fixes during pilot phases.",
+      "block_index": 15
+    },
+    {
+      "keywords": [
+        "environment setup",
+        "build verifications",
+        "status checks"
+      ],
+      "text": "Contribute to CI/CD pipeline tasks under supervision, such as environment setup, build verifications, and status checks using Azure DevOps .",
+      "block_index": 17
+    },
+    {
+      "keywords": [
+        "monitor logs",
+        "metrics",
+        "user feedback"
+      ],
+      "text": "Monitor logs, metrics, and user feedback post-deployment and raise issues with appropriate context.",
+      "block_index": 18
+    },
+    {
+      "keywords": [
+        "participate in code reviews",
+        "sprint planning",
+        "daily stand-ups"
+      ],
+      "text": "Participate in code reviews, sprint planning, and daily stand-ups , developing strong habits of collaboration and continuous learning.",
+      "block_index": 19
+    },
+    {
+      "keywords": [
+        "debugging",
+        "unit testing"
+      ],
+      "text": "Exposure to unit testing (xUnit, NUnit) and debugging tools .",
+      "block_index": 24
+    },
+    {
+      "keywords": [
+        "grow",
+        "work with senior developers"
+      ],
+      "text": "Comfortable asking questions and working with senior developers to grow fast.",
+      "block_index": 26
+    },
+    {
+      "keywords": [
+        "work onsite",
+        "hands-on",
+        "fast-paced",
+        "high-trust"
+      ],
+      "text": "You'll work onsite and hands-on in fast-paced, high-trust environment.",
+      "block_index": 34
+    },
+    {
+      "keywords": [
+        "gain deep exposure",
+        "modern software engineering practices"
+      ],
+      "text": "You'll gain deep exposure to modern software engineering practices and tools.",
+      "block_index": 35
+    },
+    {
+      "keywords": [
+        "deliver",
+        "use"
+      ],
+      "text": "You'll see your work delivered and used in pilot deployments , not sitting in backlog.",
+      "block_index": 36
+    }
+  ],
+  "education": [
+    {
+      "keywords": [
+        "degree in computer science",
+        "software engineering",
+        "or equivalent practical experience"
+      ],
+      "text": "Degree in Computer Science, Software Engineering, or equivalent practical experience.",
+      "block_index": 22
+    }
+  ],
+  "tech_stack": [
+    {
+      "keywords": [
+        "azure devops",
+        "ci/cd pipeline"
+      ],
+      "text": "Contribute to CI/CD pipeline tasks under supervision, such as environment setup, build verifications, and status checks using Azure DevOps .",
+      "block_index": 17
+    },
+    {
+      "keywords": [
+        "c#",
+        ".net"
+      ],
+      "text": "Proficiency in # and .NET , with solid understanding of object-oriented programming .",
+      "block_index": 23
+    },
+    {
+      "keywords": [
+        "xunit",
+        "nunit"
+      ],
+      "text": "Exposure to unit testing (xUnit, NUnit) and debugging tools .",
+      "block_index": 24
+    },
+    {
+      "keywords": [
+        "azure devops",
+        "git"
+      ],
+      "text": "Experience with Azure DevOps , Git , or other CI/CD systems.",
+      "block_index": 28
+    },
+    {
+      "keywords": [
+        "application insights",
+        "serilog"
+      ],
+      "text": "Familiarity with monitoring or logging tools (.., Application Insights, Serilog).",
+      "block_index": 29
+    }
+  ],
+  "candidate_traits": [
+    {
+      "keywords": [
+        "collaboration",
+        "teamwork"
+      ],
+      "text": "You will play supporting role across the software development and release lifecycle—helping the team ship quality software that' ready for real-world testing by engineers and transport planners.",
+      "block_index": 3
+    },
+    {
+      "keywords": [
+        "attention to detail",
+        "continuous learning"
+      ],
+      "text": "Help write and maintain unit and integration tests , especially around features used by pilot and beta testers.",
+      "block_index": 7
+    },
+    {
+      "keywords": [
+        "attention to detail",
+        "problem-solving",
+        "analytical thinking"
+      ],
+      "text": "Log issues clearly , suggest probable root causes, and propose initial fixes where appropriate.",
+      "block_index": 14
+    },
+    {
+      "keywords": [
+        "attention to detail",
+        "context awareness"
+      ],
+      "text": "Monitor logs, metrics, and user feedback post-deployment and raise issues with appropriate context.",
+      "block_index": 18
+    },
+    {
+      "keywords": [
+        "collaboration",
+        "continuous learning"
+      ],
+      "text": "Participate in code reviews, sprint planning, and daily stand-ups , developing strong habits of collaboration and continuous learning.",
+      "block_index": 19
+    },
+    {
+      "keywords": [
+        "attention to detail",
+        "quality focus"
+      ],
+      "text": "Structured and proactive approach to learning, with attention to detail and quality .",
+      "block_index": 25
+    },
+    {
+      "keywords": [
+        "growth mindset",
+        "collaboration",
+        "questioning"
+      ],
+      "text": "Comfortable asking questions and working with senior developers to grow fast.",
+      "block_index": 26
+    },
+    {
+      "keywords": [
+        "continuous learning",
+        "learning from live projects"
+      ],
+      "text": "strong desire to learn from live projects and understand the impact of your code in real engineering workflows.",
+      "block_index": 31
+    },
+    {
+      "keywords": [
+        "trust",
+        "collaboration"
+      ],
+      "text": "You'll work onsite and hands-on in fast-paced, high-trust environment.",
+      "block_index": 34
+    },
+    {
+      "keywords": [
+        "exposure to modern software engineering practices"
+      ],
+      "text": "You'll gain deep exposure to modern software engineering practices and tools.",
+      "block_index": 35
+    },
+    {
+      "keywords": [
+        "quality",
+        "mentorship",
+        "impact"
+      ],
+      "text": "You'll learn from talented team committed to mentorship, quality , and impact.",
+      "block_index": 37
+    }
+  ],
+  "skills": [
+    {
+      "keywords": [
+        "unit testing",
+        "integration testing"
+      ],
+      "text": "Help write and maintain unit and integration tests , especially around features used by pilot and beta testers.",
+      "block_index": 7
+    },
+    {
+      "keywords": [
+        "object-oriented programming"
+      ],
+      "text": "Proficiency in # and .NET , with solid understanding of object-oriented programming .",
+      "block_index": 23
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "job_levels": [],
+  "job_titles": [
+    "junior software developer",
+    "other (not specified in the text, so empty string): \"other\""
+  ],
+  "specializations": [],
+  "tech_stack": [
+    "docker",
+    "express.js",
+    "git",
+    "github",
+    "javascript",
+    "node.js",
+    "python",
+    "react",
+    "sql"
+  ],
+  "skills": [
+    "docker",
+    "frameworks / / libraries",
+    "git",
+    "github",
+    "languages",
+    "technical skills"
+  ],
+  "responsibilities": [
+    "assisted senior engineers with developing backend apis using node . js and express .",
+    "built task management platform",
+    "fixed bugs and improved existing application features .",
+    "implemented rest apis for managing tasks and user accounts",
+    "used git for version control and collaborated through pull requests .",
+    "used github for project version control and collaboration",
+    "wrote basic test cases for backend services ."
+  ],
+  "education": [
+    "bachelor of information technology",
+    "university of technology sydney (2020–2023)"
+  ],
+  "certifications": [],
+  "candidate_traits": [
+    "collaborative team player",
+    "communication",
+    "continuous learning",
+    "improving software quality",
+    "problem solving",
+    "task_management",
+    "team collaboration",
+    "web_development"
+  ]
+}
